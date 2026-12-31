@@ -35,7 +35,7 @@ export const profile = {
   },
 
   heroBio:
-    'I architect, develop, and orchestrate resilient end-to-end RPA workflows in AutomationEdge — unifying APIs, databases, enterprise ERPs, and legacy UIs to convert repetitive operations into observable, zero-touch pipelines.',
+    'I architect, develop, and orchestrate resilient end-to-end RPA workflows in AutomationEdge — combining Java, Spring Boot APIs, databases, enterprise ERPs, and legacy UIs to convert repetitive operations into observable, zero-touch pipelines.',
 
   // Interactive Hero Pipeline Blueprints (Switchable inside Process Studio Card)
   heroWorkflows: [
@@ -202,6 +202,7 @@ export const profile = {
     'AutomationEdge Process Studio',
     'AE Server & Control Center',
     'REST & SOAP APIs',
+    'Java & Spring Boot',
     'OCR & Document AI',
     'SQL & Data Reconciliation',
     'Python & JavaScript',
@@ -252,7 +253,7 @@ export const profile = {
   // About Section
   aboutParagraphs: [
     'I am an AutomationEdge RPA Developer focused on transforming slow, error-prone business processes into resilient, observable digital workflows. From initial process discovery and PDD/SDD documentation to Process Studio development, exception handling, and production hypercare, I own the full automation lifecycle.',
-    'Beyond screen scraping, I prefer API-first and database-backed automations that scale cleanly under heavy enterprise loads — pairing AutomationEdge with REST/SOAP APIs, SQL databases, Python/JavaScript scripting, and structured logging so every bot is easy to monitor and maintain.',
+    'Beyond screen scraping, I prefer API-first and database-backed automations that scale cleanly under heavy enterprise loads — pairing AutomationEdge with Java, Spring Boot microservices, REST/SOAP APIs, SQL databases, Python/JavaScript scripting, and structured logging so every bot is easy to monitor and maintain.',
   ],
 
   aboutHighlights: [
@@ -263,8 +264,8 @@ export const profile = {
     },
     {
       icon: 'PlugZap',
-      title: 'API & Database First',
-      desc: 'REST/SOAP integrations, JSON/XML transforms, and SQL batch operations.',
+      title: 'Java, Spring Boot & APIs',
+      desc: 'Custom Spring Boot REST services, webhook handlers, JSON/XML transforms, and SQL batch ops.',
     },
     {
       icon: 'ShieldCheck',
@@ -281,6 +282,7 @@ export const profile = {
   quickFacts: [
     { label: 'Role', value: 'RPA Developer' },
     { label: 'Primary Platform', value: 'AutomationEdge' },
+    { label: 'Backend Stack', value: 'Java & Spring Boot' },
     { label: 'Experience', value: '[Update Years]' },
     { label: 'Location', value: 'Pune, India [Update]' },
     { label: 'Work Mode', value: 'On-site / Hybrid / Remote [Update]' },
@@ -326,7 +328,7 @@ export const profile = {
   ],
 
   // Skills Matrix (Filterable by Category)
-  skillCategories: ['All', 'AutomationEdge', 'Scripting & APIs', 'Databases & Tools'],
+  skillCategories: ['All', 'AutomationEdge', 'Backend & APIs', 'Databases & Tools'],
   skills: [
     {
       name: 'AutomationEdge Process Studio',
@@ -353,20 +355,32 @@ export const profile = {
       desc: 'Workbook processing, Regex/OCR parsing, IMAP/SMTP & Outlook routing.',
     },
     {
+      name: 'Java',
+      category: 'Backend & APIs',
+      level: 88,
+      desc: 'Core Java, OOP, collections, exception handling, JDBC, and custom automation helpers.',
+    },
+    {
+      name: 'Spring Boot',
+      category: 'Backend & APIs',
+      level: 85,
+      desc: 'RESTful APIs, webhook services, Spring Data JPA, validation, and backend integrations.',
+    },
+    {
       name: 'REST / SOAP API Integration',
-      category: 'Scripting & APIs',
+      category: 'Backend & APIs',
       level: 90,
       desc: 'Auth flows (OAuth2/API Keys), JSON/XML parsing, pagination, and webhooks.',
     },
     {
       name: 'JavaScript / Node.js',
-      category: 'Scripting & APIs',
+      category: 'Backend & APIs',
       level: 85,
       desc: 'Modified JavaScript steps, data transformation, custom validation logic.',
     },
     {
       name: 'Python Automation',
-      category: 'Scripting & APIs',
+      category: 'Backend & APIs',
       level: 82,
       desc: 'Helper scripts for document parsing, pandas transforms, and file ops.',
     },
@@ -397,7 +411,7 @@ export const profile = {
         'Implemented structured exception handling, retry logic, and automated email/dashboard alerting to maintain high SLA compliance.',
         'Partnered with business analysts to author PDD/SDD specs, conduct UAT, and support post-production hypercare.',
       ],
-      tags: ['AutomationEdge', 'Process Studio', 'REST APIs', 'SQL', 'JavaScript'],
+      tags: ['AutomationEdge', 'Process Studio', 'Java', 'Spring Boot', 'REST APIs', 'SQL'],
     },
     {
       role: '[Previous Role / Internship]',
